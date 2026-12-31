@@ -1,0 +1,9 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+base = "PafStat-V15.2"
+publish = "public"
+command = "npm ci && npm test"
+[functions]
+directory = "netlify/functions"
+node_bundler = "esbuild"
